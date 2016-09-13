@@ -5,7 +5,7 @@ Thanks for agreeing to help us add to this website!! Here are a couple of step b
 1. Write up you workshop page in MarkDown [Following these guidelines](#markdown-workshop-pages)
 2. or..you use your favorite html writing tool to write you workshop page content in html
 3. [Link your new workshop page to the website](#link-your-new-workshop-page-to-the-website)
-4. [What should I put in my workshop page?]
+4. [What should I put in my workshop page?](#what-should-i-put-in-my-workshop-page)
 
 ## Markdown Workshop Pages
 Most of our workshop pages are written in Markdown (like this wiki). Following the template structure shown below.
@@ -80,10 +80,10 @@ Also, once you add the link. It might take up to an hour for the page content to
 ## What should I put in my workshop page?
 
 Don't forget:
-+ [] Your name!!
-+ [] Links to any data files you need to download 
-+ [] Links/Instructions for downloading software
-+ [] Links to external websites with follow-up information
-+ [] Links to any presentation slides or handouts
-+ [] (optional) Code and outputs...super fancy
++ [ ] Your name!!
++ [ ] Links to any data files you need to download 
++ [ ] Links/Instructions for downloading software
++ [ ] Links to external websites with follow-up information
++ [ ] Links to any presentation slides or handouts
++ [ ] (optional) Code and outputs...super fancy
 
