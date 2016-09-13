@@ -27,3 +27,11 @@ It's fairly easiest way to to create your file directly in the github website in
 ## Link your new workshop page to the website
 
 To link your new workshop page to the front page of the website. Do to the **_posts/** and edit the **details.md** file.
+
+**Note:** add the link to your .md file **without the extension
+
+For example: the link to the "spreadsheets.md" workshop page is printed below
+```
+<a href="#workshop-schedule-and-registration">Register</a> | <a href="{{site.root}}/workshops/spreadsheets">Webpage</a>
+```
+Also, once you add the link. It might take up to an hour for the page content to update.
