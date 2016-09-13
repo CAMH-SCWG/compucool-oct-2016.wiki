@@ -11,7 +11,7 @@ Thanks for agreeing to help us add to this website!! Here are a couple of step b
 Most of our workshop pages are written in Markdown (like this wiki). Following the template structure shown below.
 It's fairly easiest way to to create your file directly in the github website interface. Going to the **workshops** folder and then clicking on the **Create New File** Button to the top right. Remember to use the file extension ".md"
 
-**Tip**:You can checkout any other workshop pages in **raw** view to get some ideas.
+**Tip**:You can look at other workshop pages in **raw** view to get some ideas.
 
 ### Markdown Template
 ```
